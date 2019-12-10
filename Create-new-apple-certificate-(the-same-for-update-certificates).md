@@ -18,6 +18,6 @@
 ![](https://66.media.tumblr.com/20d8d805c8c70ead758fcda82308983e/0401ffa35fc4a738-c6/s1280x1920/32f7b8e0b6ea04976f2a9970c0084b8ecbe99f23.jpg)
 
 ### 6. Если делаем сертификат для Apple pay, дополнительно ставим галку "выбрать специфический ключ.
-![](/var/folders/gd/m8s7krn95yz7rnpgpqj8285h0000gn/T/com.monosnap.monosnap/2019-12-10 14-20-23.jpg)
+![](https://66.media.tumblr.com/079bffb3dd2af15775bb49c7b37d0680/c4c545e14451ea79-35/s1280x1920/7a5068dd32b39cf368324d0d2e099668147ea5aa.jpg)
 
 7. Что именно нужно выбрать в следующем окне смотрим тут: https://help.apple.com/developer-account/#/devbfa00fef7

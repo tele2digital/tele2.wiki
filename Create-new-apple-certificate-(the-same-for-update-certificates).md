@@ -20,4 +20,5 @@
 ### 6. Если делаем сертификат для Apple pay, дополнительно ставим галку "выбрать специфический ключ. Жмем "далее".
 ![](https://66.media.tumblr.com/079bffb3dd2af15775bb49c7b37d0680/c4c545e14451ea79-35/s1280x1920/7a5068dd32b39cf368324d0d2e099668147ea5aa.jpg)
 
-### 7. Что именно нужно выбрать в следующем окне смотрим тут: https://help.apple.com/developer-account/#/devbfa00fef7 Сейчас это `ECC and 256-bit key pair`
+### 7. Что именно нужно выбрать в следующем окне смотрим тут: https://help.apple.com/developer-account/#/devbfa00fef7 
+Сейчас это `ECC and 256-bit key pair`

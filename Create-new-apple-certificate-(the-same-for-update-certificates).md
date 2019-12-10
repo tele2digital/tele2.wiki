@@ -22,3 +22,6 @@
 
 ### 7. Что именно нужно выбрать в следующем окне смотрим тут: https://help.apple.com/developer-account/#/devbfa00fef7 
 Сейчас это `ECC and 256-bit key pair`
+![](https://66.media.tumblr.com/02169acdd6bbc55314031595e5e66ed5/6470e174ce46407d-20/s1280x1920/240342dfa094c297c73c176361fbdd1f0a0b2516.jpg)
+
+### 8. Жмем "далее" и файл сохраняется на диске компьютера в указанную вами папку

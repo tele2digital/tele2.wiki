@@ -1,0 +1,10 @@
+### 1. В https://developer.apple.com/account/resources/certificates/list жмем на "плюс" 
+![](https://66.media.tumblr.com/1069032562663b2f9af0b561b2b37013/9fc004872a853e57-74/s1280x1920/3974f0999c1a19d6b0cecbf09ea528e3f268fcb9.jpg)
+
+### и выбираем нужный тип сертификата
+![](https://66.media.tumblr.com/2799ba65235784c317409b70c1a47fde/1d3506e58a176e68-d1/s1280x1920/e85e726f19df87f286670c70f1be3decb231bf08.jpg)
+
+
+### 2. на следующей странице выбираем нужное Ap ID (или Merchant ID, в зависимости от сертификата).
+![](https://66.media.tumblr.com/b80d9b263eece4def6bcb64728d360d1/464447f8bb8fc827-4f/s1280x1920/d680a2575b26759618d85f26905b6fb0ce640034.jpg)
+

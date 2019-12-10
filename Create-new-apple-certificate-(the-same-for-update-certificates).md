@@ -8,3 +8,6 @@
 ### 2. на следующей странице выбираем нужное Ap ID (или Merchant ID, в зависимости от сертификата).
 ![](https://66.media.tumblr.com/b80d9b263eece4def6bcb64728d360d1/464447f8bb8fc827-4f/s1280x1920/d680a2575b26759618d85f26905b6fb0ce640034.jpg)
 
+### 3. Жмем "далее" и попадаем на эту страницу
+![](https://66.media.tumblr.com/0632fbc9a1154eaaeeead820c9da5285/3e415f60afcf92e8-19/s1280x1920/cbf66f515c3e516dfd2501b9cda60495f79fc81e.jpg)
+https://help.apple.com/developer-account/#/devbfa00fef7

@@ -11,6 +11,13 @@
 ### 3. Жмем "далее" и попадаем на эту страницу
 ![](https://66.media.tumblr.com/0632fbc9a1154eaaeeead820c9da5285/3e415f60afcf92e8-19/s1280x1920/cbf66f515c3e516dfd2501b9cda60495f79fc81e.jpg)
 
-4. Отправляемся в макбук и открываем приложение Keychain Access. Где выбираем пункт 
+### 4. Отправляемся в макбук и открываем приложение Keychain Access. Где выбираем пункт 
 ![](https://66.media.tumblr.com/0cda94b0fca7860ef79752bfa02ea44d/de5db4318cf40cb8-e9/s1280x1920/23dcfe91576493c40b601463251d46f5475e0ffa.jpg)
-https://help.apple.com/developer-account/#/devbfa00fef7
+
+### 5. В следующем окне программы Keychain Access выбираем пункт "Сохранить на диск.
+![](https://66.media.tumblr.com/20d8d805c8c70ead758fcda82308983e/0401ffa35fc4a738-c6/s1280x1920/32f7b8e0b6ea04976f2a9970c0084b8ecbe99f23.jpg)
+
+### 6. Если делаем сертификат для Apple pay, дополнительно ставим галку "выбрать специфический ключ.
+![](/var/folders/gd/m8s7krn95yz7rnpgpqj8285h0000gn/T/com.monosnap.monosnap/2019-12-10 14-20-23.jpg)
+
+7. Что именно нужно выбрать в следующем окне смотрим тут: https://help.apple.com/developer-account/#/devbfa00fef7

@@ -1,6 +1,6 @@
 Обновление Apple Pay Payment Processing сертификата
 
-1. В панели apple developer (https://developer.apple.com/account/resources/certificates/list) создаем новый, отпрвляем его в p12 ребятам из платежной системы
+1. В панели apple developer (https://developer.apple.com/account/resources/certificates/list) создаем новый, отпрвляем его в p12 ребятам из платежной системы (Подробное создание сертификата описано 
 ![](https://66.media.tumblr.com/0e9fdc17a49b21f76b025a929976067d/50398ac1f0610fdc-bc/s1280x1920/48472bf285fbb2185c430c36186ce49f719d87c5.jpg)
 
 2. платежная система конвертирует его определенным набором команд (разделяют сертификат и ключ). Затем, внутри команды ключ передается админам для установки

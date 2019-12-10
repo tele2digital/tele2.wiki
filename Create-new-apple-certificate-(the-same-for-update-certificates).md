@@ -29,3 +29,6 @@
 
 ### 2.5. Загружаем файл, полученый в п.1.5.  и нажимаем "далее"
 ![](https://66.media.tumblr.com/babd5c80f0829dcfdcdd6f8c2e74c49a/fc544e1010941a9d-d1/s1280x1920/88096ee412c4defdc9a96b63e8547f535540eb4a.jpg)
+
+2.6. Должны увидеть такую страницу
+![](https://66.media.tumblr.com/8cbf1c0765f59bdd15a6e68e4441a760/51075892db18175f-cd/s1280x1920/b52074c73411d7ca14202109fb08dec2a8e2a736.jpg)

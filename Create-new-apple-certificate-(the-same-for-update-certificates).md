@@ -10,4 +10,7 @@
 
 ### 3. Жмем "далее" и попадаем на эту страницу
 ![](https://66.media.tumblr.com/0632fbc9a1154eaaeeead820c9da5285/3e415f60afcf92e8-19/s1280x1920/cbf66f515c3e516dfd2501b9cda60495f79fc81e.jpg)
+
+4. Отправляемся в макбук и открываем приложение Keychain Access. Где выбираем пункт 
+![](https://66.media.tumblr.com/0cda94b0fca7860ef79752bfa02ea44d/de5db4318cf40cb8-e9/s1280x1920/23dcfe91576493c40b601463251d46f5475e0ffa.jpg)
 https://help.apple.com/developer-account/#/devbfa00fef7
